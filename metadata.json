@@ -1,0 +1,6 @@
+{
+  "name": "Nepal Carbon Futures",
+  "description": "High-integrity carbon projects and climate solutions for a low-carbon, climate-resilient Nepal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

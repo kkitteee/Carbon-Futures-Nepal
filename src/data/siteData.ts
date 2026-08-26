@@ -22,7 +22,7 @@ export const FOUNDER_DATA: TeamMember = {
   name: 'Bikash Adhikari',
   title: 'Lead, Nepal Carbon Futures',
   initials: 'BA',
-  image: '/bikash-adhikari.png',
+  image: '/public/bikash-adhikari.png',
   experience: '15+ Years in Renewable Energy, Climate Change & Sustainable Development',
   bio: "Bikash has been working in Nepal's clean energy and climate work for the last 15 years, from biogas research to national programs to finally establishing his own businesses. He is a graduate of the Asian Institute of Technology, with a Master's in Energy Management. In the process, he has worked with various agencies such as HomeBiogas and the Alternative Energy Promotion Center in a wide range of areas, from access to rural energy to sustainable development planning. Through everything, there is a consistent emphasis on making climate finance and policy into projects that are built. He now applies his expertise to his work at Nepal Carbon Futures.",
   expertise: [],
